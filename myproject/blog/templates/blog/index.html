@@ -9,16 +9,16 @@
     <h1>My blog posts</h1>
     <ul>
         <li>
-            <h2>{{ post.title }}</h2>
-            <p>{{ post.body }}</p>
+            <h2>{{ posts.0.title }}</h2>
+            <p>{{ posts.0.body }}</p>
         </li>
         <li>
-            <h2>Post Titel 2</h2>
-            <p>Das ist mein zweiter Post</p>
+            <h2>{{ posts.1.title }}</h2>
+            <p>{{ posts.1.body }}</p>
         </li>
         <li>
-            <h2>Post Titel 2</h2>
-            <p>Das ist mein zweiter Post</p>
+            <h2>{{ posts.2.title }}</h2>
+            <p>{{ posts.2.body }}</p>
         </li>
     </ul>
 </body>
