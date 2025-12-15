@@ -2,4 +2,10 @@ from django.shortcuts import render
 
 
 def index(request):
-    return render(request, "blog/index.html")
+    context = {
+        'post': {
+            'title': 'Post Titel',
+            'body': 'Das ist mein Post',
+        }
+    }
+    return render(request, "blog/index.html", context)
