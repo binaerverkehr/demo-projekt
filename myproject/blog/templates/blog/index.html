@@ -7,19 +7,18 @@
 </head>
 <body>
     <h1>My blog posts</h1>
+    <p>Beiträge: {{ posts|length }}</p>
+    {% if posts %}
     <ul>
+        {% for post in posts %}
         <li>
-            <h2>{{ posts.0.title }}</h2>
-            <p>{{ posts.0.body }}</p>
+            <h2>{{ forloop.counter }}. {{ post.title|title }}</h2>
+            <p>{{ post.body|truncatewords:10 }}</p>
         </li>
-        <li>
-            <h2>{{ posts.1.title }}</h2>
-            <p>{{ posts.1.body }}</p>
-        </li>
-        <li>
-            <h2>{{ posts.2.title }}</h2>
-            <p>{{ posts.2.body }}</p>
-        </li>
+        {% endfor %}
     </ul>
+    {% else %}
+    <p>Noch keine Beiträge vorhanden.</p>
+    {% endif %}
 </body>
 </html>
